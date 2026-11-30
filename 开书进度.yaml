@@ -1,0 +1,11 @@
+# 开书进度：本书开书流程的当前状态（格式见 guji-manager doc/01-开新书/开书全流程.md 第五节）
+# 本文件 2026-11-30 随经验目录迁移补建，只填能从本仓确认的字段；其余待负责人补。
+book_id: 988g3f0wsu
+title: 史記欽定四庫全書文淵閣本
+ws_repo: guji-workspace/988g3f0wsu-shi-ji-wen-yuan-ge
+work_id: d59f20aowb9c
+vols: {"01": "第 243 冊", "02": "第 244 冊"}   # README 记载的册；迭代经验提到共 12 册，册表待补
+goal: v0.1
+status: "已出 v0.1（code/code.yaml k20 注：11-16 v0.1 验收轮）；本书后面基本不再整书重跑（迭代经验-2026-11-23至11-30）"
+glyph_lib: {borrow: none, note: "2026-11-10 撤借库，只用本书刻例库；auto_backfill 关"}
+waiting_on: "v0.10.1 换钉清单，等 CV0 发版号（迭代经验第五节）"

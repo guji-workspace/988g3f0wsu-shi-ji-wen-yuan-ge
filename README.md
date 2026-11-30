@@ -27,3 +27,7 @@ defaults.yaml、样页单 samples.yaml）从 open-guji-cv `books/shiji_wyg/` 搬
 书级代码打 tag（`code/` 出新版 k<N> 后）：本地 `git tag k<N> <提交> && git push origin k<N>`；云端会话走 ai-team 中转站
 `python3 process/tag.py guji-workspace/<本仓> <40 位提交号> k<N> "说明"`（只认 main 上的提交）。别改 `code/` 下已发版的文件来记这些说明——
 `code/` 里任何文件变了，钉了 `code: N` 的册起跑前就会报和 k<N> 不符。
+
+## 经验
+
+人写的经验、决定在 [`经验/`](经验/README.md)（索引在该目录 README）：迭代经验 `经验/迭代经验-2026-11-23至11-30.md`（原 `docs/迭代经验-2026-11.md`）、开书经验、决定记录。`experiments/` 是工具生成的产物包页，不手写。
