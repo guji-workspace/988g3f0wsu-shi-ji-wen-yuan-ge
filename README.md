@@ -18,15 +18,12 @@
 书衣、封面、书名叶、目次、封底整张不拆；上开是无版框的题名叶（御製序、各卷提要首叶）时按墨迹外框裁成一页，下开无墨不出页。
 工具与拆页表见 A31 项目文件 `史记文渊阁/`。
 
-## 书级代码 `code/`
+## 书级代码 `code/`（2026-11-30 停用）
 
-2026-11-09 起本书专属的切分代码（职名页 roster_segment／roster_glyph、雙行小注逐步切 jiazhu_step、写本参数缺省
-defaults.yaml、样页单 samples.yaml）从 open-guji-cv `books/shiji_wyg/` 搬到本仓 `code/`，有自己的版本号 `k<N>`，
-不跟 cv 一起发版。改法见 `code/README.md`。跑本书要 cv ≥0.7.0，且工作区就是本仓（`-w <本仓根>`）。
-
-书级代码打 tag（`code/` 出新版 k<N> 后）：本地 `git tag k<N> <提交> && git push origin k<N>`；云端会话走 ai-team 中转站
-`python3 process/tag.py guji-workspace/<本仓> <40 位提交号> k<N> "说明"`（只认 main 上的提交）。别改 `code/` 下已发版的文件来记这些说明——
-`code/` 里任何文件变了，钉了 `code: N` 的册起跑前就会报和 k<N> 不符。
+2026-11-09～11-29 本书专属切分代码放在本仓 `code/`（k1–k28）。11-29 换钉 cv 0.10.x＋组 wenyuange@5 后，
+这些代码已归进 cv 公共仓与组配置，`code/` 于 2026-11-30 删除（CV0 确认；旧版可从 git 历史与 tag `k<N>` 找回）。
+依据：CV2 切字段 A/B（42 册 cut-bench 40 页 310 列）六步逐字节零差；版面差异归因为 cv border_detect 1.21
+默认开关，金标 56 页 line_ok 0.9979（关掉为 0.9115），属预期改进。
 
 ## 经验
 
