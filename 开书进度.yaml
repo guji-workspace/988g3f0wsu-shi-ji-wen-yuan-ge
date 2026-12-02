@@ -9,3 +9,20 @@ goal: v0.1
 status: "已出 v0.1（code/code.yaml k20 注：11-16 v0.1 验收轮）；本书后面基本不再整书重跑（迭代经验-2026-11-23至11-30）"
 glyph_lib: {borrow: none, note: "2026-11-10 撤借库，只用本书刻例库；auto_backfill 关"}
 waiting_on: "v0.10.1 换钉清单，等 CV0 发版号（迭代经验第五节）"
+
+dashboard:
+  as_of: 2026-12-02
+  # 顺序：跑完pipeline、切分、字形库(v0.1前少见字)、形近字、出v0.1(含文意)、迭代、字形库自检、参校本对比
+  steps: [done, done, done, done, done, doing, doing, doing]
+  notes:
+    - "42 册 pipeline 跑完，v0.2 整书轮 11-25 标 main"
+    - "切分金标 cut-bench 40 页；新配置（判官、框型）未落到产物，不重跑"
+    - "字形库 69,641 例；11-26 回库例核对撤 4 例"
+    - "形近字金标 dataset #138；guard_pairs 四对进 wenyuange@7"
+    - "已出 v0.1；待审网站口径 10 格（复核 6）"
+    - "迭代：压待审、换钉 cv 0.10.17＋corpus 14，140 格人裁绑回重跑进行中"
+    - "字形库自检：按 CV3 现成脚本做，进行中；外来墨扫描 42 册已出（在库高置信 15 例待复核）"
+    - "参校本对比：全书脚本已跑（差异 0.17%），真差异/异体抽样看图落事件进行中"
+  now: "批 1 写库待定级别＋26 格审阅页等 Sheldon；字形库自检、参校本对比进行中"
+  next: "140 格人裁绑回重跑（已在 cv 0.10.17＋corpus 14）；字形库自检出清单"
+  block: "glyph_audit 两批待 Sheldon 定级别"
