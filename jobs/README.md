@@ -15,7 +15,7 @@
 任务库 11-23 起在 Cloudflare D1（`guji-jobs`），Neon、wss 桥（relay.open-guji.com/jobsdb）、旧美国机 Postgres 都不再用。**令牌只用 `JOBSDB_TOKEN`，别设 `JOBSDB_URL`**；也不再需要 `GUJI_REQUIRE_JOBSDB`。令牌不要打印、不要写进聊天／文档／提交。
 
 1. 载入令牌：`eval "$(python3 /home/user/guji-dev-secret/gsecrets.py export)"`（先 `add_repo` 密钥仓 `sheldonlidev/guji-dev-secret`，克隆到 `/home/user/guji-dev-secret`），用 `[ -n "$JOBSDB_TOKEN" ] && echo set` 核对，只看是否 set。
-2. 版本（12-05 更新）：史記现钉 cv 0.10.x，manager 用最新 PATCH tag；命令一律用五步写法 `guji <步> <命令>`（如 `guji pipeline products pack promote` 的 pipeline 指第二步，不是旧前缀；manager #1900 起旧前缀删除）。下文老写法仅作历史记录。
+2. 版本（12-05 更新）：史記现钉 cv 0.10.x，manager 用最新 PATCH tag；命令用五步写法 `guji <步> <命令>`。跨步公共命令（uid／events／bench／eval／exp／perf／check／gold／review-pages／pending-stats）不带 `pipeline` 前缀（manager #1900 起旧前缀不再兼容）。下文老写法仅作历史记录。
 3. 交单（在书仓根）：
    ```
    export GUJI_JOBS_WHO=SJ-batch          # 收尾通知按这个登记名送；会话换了要重登 register.py SJ-batch --account a
