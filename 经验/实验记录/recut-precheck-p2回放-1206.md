@@ -6,7 +6,7 @@
   - manual-cells：11-30 的副本（bench 缓存，446 条），p2 的 7 条整列钉（19:2:5/6/7、23:2:1、25:2:5/6、29:2:6）都没有 geom；
   - 书层 book_defaults 去掉 `seal_detect.stain_fit: false`（即 12-06 之前），册层也没有；组 wenyuange@8；
   - 产物：四册 12-06 重切前的 ★main 老包（19 cv0.7.112-…-g30、23/29 …-g30-a2、25 cv0.10.32-…-r25p5）。
-- 对照：现状（中心库 rev 2184xxx 的 manual-cells 462 条、书层 stain_fit false）。
+- 对照：现状（manual-cells 462 条（含 CV2 补丁 rev 2182175 与 23:2:5 rev 2182214）、书层 stain_fit false）。
 
 ## 结果
 
