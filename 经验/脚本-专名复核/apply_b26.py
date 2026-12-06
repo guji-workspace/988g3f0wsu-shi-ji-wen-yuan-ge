@@ -15,6 +15,7 @@ def reign_map(t):
     if re.fullmatch(r'孝景前[二三四五六七元]年',t): return ('hixiz2yvsirm','前元')
     if re.fullmatch(r'孝景中[二三四五六元]年',t): return ('hixidx4p62v4','中元')
     return None
+EXCL={'荘公','獻子','小子','越人','荆王負芻','魏丞相','樊將軍','灌將軍','韓將軍','公子職'}
 ST=collections.Counter(); ch={}; BYV=collections.defaultdict(collections.Counter)
 for f in sorted(glob.glob(D+'/*.entity.json')):
     v=os.path.basename(f)[:2]; raw=open(f,encoding='utf8').read(); d=json.loads(raw)
@@ -24,9 +25,12 @@ for f in sorted(glob.glob(D+'/*.entity.json')):
         k=(e['type'],e['text']); r=K.get(k)
         if e['target']['status']!='new_candidate' or r is None: new.append(e); continue
         a=r['action']
+        if e['text'] in EXCL and a=='mapped': ST['excl']+=1; new.append(e); continue
         if a in('mapped','created') and r.get('entity_id'):
             i=r['entity_id']; e['target']={'status':'matched','entity_id':i,'canonical_name':info[i]['primary_name'],'note':NOTE}
             ST[(e['type'],a)]+=1; BYV[v][a]+=1; new.append(e); continue
+        if a=='not_entity' and e['type']=='people':
+            ST['people_removed']+=1; BYV[v]['x']+=1; continue
         if a=='not_entity':
             rm=reign_map(e['text'])
             if rm:
