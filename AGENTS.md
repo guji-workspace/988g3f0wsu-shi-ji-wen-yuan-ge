@@ -13,3 +13,9 @@
 - 经验写本仓 `经验/`，跨书通用的进 guji-agent 经验收件箱（直接推 main，跑 scripts/check.py）。
 - 待审数只认网站 `/api/pending?book=988g3f0wsu&vol=NN` 逐册相加。
 - 环境变量的值（令牌等）不打印、不写文件。
+
+## 仓库提交规矩（Sheldon 2026-12-08 定）
+- 史記书仓、guji-agent、ai-team 是文档类仓：直接 commit 推 main，不开 PR；推之前 `git pull --rebase`，只 add 自己的文件。
+- guji-manager 和 open-guji-cv 走 PR，自审自合到 dev，需要时自己发版。book-text 仍然只进 dev。
+- 仍要 Sheldon 点头：force push、删数据、推翻人裁、写正式库 `--apply`。
+- 全文见 guji-agent `plugins/guji/knowledge/4-反馈迭代/已定不用再问的模式化操作.md`「仓库提交规矩」。
