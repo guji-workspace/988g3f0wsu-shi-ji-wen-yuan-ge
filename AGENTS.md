@@ -16,6 +16,6 @@
 
 ## 仓库提交规矩（Sheldon 2026-12-08 定）
 - 史記书仓、guji-agent、ai-team 是文档类仓：直接 commit 推 main，不开 PR；推之前 `git pull --rebase`，只 add 自己的文件。
-- 直推 main 只限史記书仓、guji-agent、ai-team 三类。guji-manager、open-guji-cv、open-guji-dataset 都走 PR，自审自合（manager／cv 合到 dev，需要时自己发版）。book-text 仍然只进 dev，每日合 main。
+- 直推 main 只限史記书仓、guji-agent、ai-team 三类。open-guji-dataset 走 PR 自审自合；guji-manager、open-guji-cv 自 2026-12-08（Sheldon 定，Book 12-09 转）起不开 PR，直接 commit 推 dev，需要时自己发版（动缺省值的合前 send.py 知会 CV0／GM2）。book-text 仍然只进 dev，每日合 main。
 - 仍要 Sheldon 点头：force push、删数据、推翻人裁、写正式库 `--apply`。
 - 全文见 guji-agent `plugins/guji/knowledge/4-反馈迭代/已定不用再问的模式化操作.md`「仓库提交规矩」。
