@@ -15,3 +15,9 @@
 ## 附：撤 text_decision 里的 AI confirm
 - 同批 4 格切坏（01 u3694、37 u24197、40 u29850、42 u22298）撤 AI 字：`ruling_void --kind confirm --u` 在 0.8.13 前对 text_decision 行撤不中（只认 payload.u），`--key` 只命中新表时报 KeyError workspace.yaml；当时改用 `--ids-file`（演练 matched 5 → apply deleted 5），manager dev 5c742ed7 已修。
 - 不先撤 AI 裁定就 `pending add`，settle-sync 会立刻按现行裁定把条目关掉。
+
+## 坑 3：手工落 book-text 后实体校验字没跟，每日合并被 V2 --strict 拦（12-16）
+- GM4 手工落 3 格（5ea9f5fc）只改了 char.json，实体层 text_version 跟过去了，但专名 text 仍是旧字：01 #268「保和殿大學士」（u3697 刻形是「太」，看图核过）、30 #2132「雎」。V2 --strict 报 F-OV-02，dev→main 合并不过。
+- 修法（book-text 48f93914bd）：把这两条实体的 text 改成现文本字（canonical_name 不动），再对 01、30 各跑 `bump_original.py <目录> --line entity --level patch --chapter <册>`，`local_check.py --dev` 全部通过后推 dev；全仓 V2 --strict 的 F-OV-02 读回 0。
+- 以后：手工落 book-text 改字时，同一提交里查该 u 是否落在实体（u_start≤u≤u_end）或标点锚上，有就同步实体 text 并 bump entity 线，推前跑 `local_check.py --dev`。bump_original 本身不改校验字（防把错位洗白），要人改。
+- 磁盘坑：本机 book-text 全量 worktree 会撑满盘；只改一本书用 `git worktree add --no-checkout` ＋ `sparse-checkout set --no-cone '/Book/<路径>/' '/scripts/' …`（约 200 MB）。
