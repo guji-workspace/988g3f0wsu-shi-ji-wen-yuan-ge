@@ -1,0 +1,5 @@
+{"kind": "u_void", "book": "29", "stream": "rulings", "id": null, "key": "29:2:6:13", "reason": "窗口对不上（裁定 府史｜張守，现行 長史｜守節）", "at": "2026-11-25T07:30:56Z", "by": "u-migrate"}
+{"kind": "u_void", "book": "29", "stream": "rulings", "id": null, "key": "29:2:6:15", "reason": "窗口对不上（裁定 史張｜節□，现行 張守｜正義）", "at": "2026-11-25T07:30:56Z", "by": "u-migrate"}
+{"kind": "u_void", "book": "29", "stream": "rulings", "id": null, "key": "29:2:6:16", "reason": "窗口对不上（裁定 張守｜□張，现行 守節｜義張）", "at": "2026-11-25T07:30:56Z", "by": "u-migrate"}
+{"kind": "u_void", "book": "29", "stream": "rulings", "id": null, "key": "29:2:6:14", "reason": "窗口对不上（裁定 史史｜守節，现行 史張｜節正）", "at": "2026-11-25T07:30:56Z", "by": "u-migrate"}
+{"kind": "u_review", "book": "29", "stream": "events", "id": "evt_SJ-glyphfix-1118_000002", "key": "29:75:1:17b", "u": 13763, "reason": "u 迁移挂不上：人裁「講」，账上这格是「讀」（切分变过，原人裁可能判的是挪走的那格），请对着现行切分重看", "at": "2026-11-25T07:30:56Z", "by": "u-migrate"}

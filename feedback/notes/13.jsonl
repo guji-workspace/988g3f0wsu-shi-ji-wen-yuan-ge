@@ -1,0 +1,1 @@
+{"book": "13", "u": 2803, "cell": "13:115:7:17", "batch": "sj-ai-1127", "trace": [{"level": "L2", "model": "claude-opus-5-5", "char": "▣", "conf": "low", "why": "现字▣，原因类ref_lacuna；空白格不硬判，留人审。", "s": "空白/阙字格，未判", "status": "unsure", "evidence": [], "log": []}]}

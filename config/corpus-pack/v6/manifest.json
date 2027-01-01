@@ -1,0 +1,20 @@
+{
+ "corpus_version": 6,
+ "created": "2026-11-16",
+ "built_with": {
+  "cv_version": "0.7.44",
+  "cv_commit": "3be88775"
+ },
+ "note": "SJ v0.1：〓/？占位 9 处回写真字（垣 鄡 防×4 𢨲 黻 稱，人裁与 Sheldon 11-16 定；一字换一字，字数不变，𢨲 为四字节故文件多 1 字节）；疑人裁错 11 处仍留占位（见 人裁疑错清单-1112/〓位人裁疑错-11格-1116.tsv）",
+ "base": 28,
+ "items": [
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/shiji_wyg_daizhige.txt",
+   "size": 3526839,
+   "sha256": "3687ed63e4ff96a1c4bff1cf86856b4791855fb18820fd79f6e43d827767bee1",
+   "store": "r2"
+  }
+ ]
+}

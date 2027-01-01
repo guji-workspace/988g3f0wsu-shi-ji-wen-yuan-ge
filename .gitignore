@@ -4,10 +4,13 @@
 # 原图：R2 页表 988g3f0wsu/01、988g3f0wsu/02，`guji source pull <册> -w <本目录>` 取
 data_full/
 # 产物、缓存、派生库
-output/
+output/*
+!output/glyph_store/
 products/
 products_snap/
 cache/
 binarized/
 __pycache__/
 *.pyc
+# 单字决定的本机缓存（真源在中心库 text_decision，db pull 拉、db push 推）
+feedback/decisions/

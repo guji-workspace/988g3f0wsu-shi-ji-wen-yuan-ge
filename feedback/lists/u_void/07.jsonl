@@ -1,0 +1,4 @@
+{"kind": "u_void", "book": "07", "stream": "rulings", "id": null, "key": "07:94:6:21", "reason": "窗口对不上（裁定 徒□｜五百，现行 徒一｜五）", "at": "2026-11-25T07:29:32Z", "by": "u-migrate"}
+{"kind": "u_void", "book": "07", "stream": "rulings", "id": null, "key": "07:17:5:20", "reason": "旧提示词版本，seed_admit 不认（evt_llm-session-sj-ry-1108_000002~u: 组 ry 的版本 'rm-l2-1' seed_admit 不认（可用：['ry-l2-2']、vis1:<哈希>；换了提示词版本要写进 rulings/ver_equiv.yaml））", "at": "2026-11-25T07:29:32Z", "by": "u-migrate"}
+{"kind": "u_review", "book": "07", "stream": "events", "id": "evt_r74-v01_007001", "key": "07:97:5:21", "u": 18251, "reason": "u 迁移挂不上：人裁「鄗」，账上这格是「□」（切分变过，原人裁可能判的是挪走的那格），请对着现行切分重看", "at": "2026-11-25T07:29:32Z", "by": "u-migrate"}
+{"kind": "u_review", "book": "07", "stream": "events", "id": "evt_r74-v01_007002", "key": "07:97:7:2", "u": 18272, "reason": "u 迁移挂不上：人裁「鄗」，账上这格是「□」（切分变过，原人裁可能判的是挪走的那格），请对着现行切分重看", "at": "2026-11-25T07:29:32Z", "by": "u-migrate"}

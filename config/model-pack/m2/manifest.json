@@ -1,0 +1,351 @@
+{
+ "schema": "model-pack/1",
+ "version": 2,
+ "book": "988g3f0wsu",
+ "note": "m2：加 IDS U-Net（jue、yi_560，自语料底库挪来）、卡带出处",
+ "items": [
+  {
+   "schema": "model/1",
+   "kind": "ids_model",
+   "root": "data",
+   "path": "config/groups/ids/rr.json",
+   "size": 244995,
+   "sha256": "e4c567c3f3fad2afed3ddad3e715148ce6169a4b8a82ca169c7c2b89b1ba7935",
+   "level": "book",
+   "owner": "988g3f0wsu",
+   "consumers": [
+    "seed_admit"
+   ],
+   "source": {
+    "script": "research/m7/train_split.py",
+    "trained_on": "本书在线 IDS 模板库与判法（如史記 ids/rr.json）"
+   }
+  },
+  {
+   "schema": "model/1",
+   "kind": "l2_head",
+   "root": "data",
+   "path": "config/groups/l2model/jys.json",
+   "size": 85488,
+   "sha256": "33dae79284547bde4b4d9043cf58856cc74d9e16b72045027a76d5c198441b7d",
+   "level": "book",
+   "owner": "988g3f0wsu",
+   "consumers": [
+    "seed_admit"
+   ],
+   "source": {
+    "script": "research/m7/ctx/l2model_train.py",
+    "trained_on": "殿本 L3 答案（l2m-2）；史記等书现为复制件",
+    "base": "sikuroberta"
+   }
+  },
+  {
+   "schema": "model/1",
+   "kind": "l2_head",
+   "root": "data",
+   "path": "config/groups/l2model/rm.json",
+   "size": 67596,
+   "sha256": "a0c3de168c2e86e0577eb1d5991191d0068a0373d8134396a987759878bbcdd4",
+   "level": "book",
+   "owner": "988g3f0wsu",
+   "consumers": [
+    "seed_admit"
+   ],
+   "source": {
+    "script": "research/m7/ctx/l2model_train.py",
+    "trained_on": "殿本 L3 答案（l2m-2）；史記等书现为复制件",
+    "base": "sikuroberta"
+   }
+  },
+  {
+   "schema": "model/1",
+   "kind": "l2_head",
+   "root": "data",
+   "path": "config/groups/l2model/ry.json",
+   "size": 67568,
+   "sha256": "28c401d178fec6231b9e2aca15f1102656bb15972ec0cda0c6b2b59fc9bbc8df",
+   "level": "book",
+   "owner": "988g3f0wsu",
+   "consumers": [
+    "seed_admit"
+   ],
+   "source": {
+    "script": "research/m7/ctx/l2model_train.py",
+    "trained_on": "殿本 L3 答案（l2m-2）；史記等书现为复制件",
+    "base": "sikuroberta"
+   }
+  },
+  {
+   "schema": "model/1",
+   "kind": "pair_shape",
+   "root": "data",
+   "path": "config/groups/pair_shape_zhy.json",
+   "size": 2511405,
+   "sha256": "a11e29a408b3acd3b090b7e880724ba3a9dfb13a82aa8e8164fe0f518784f0ee",
+   "level": "book",
+   "owner": "988g3f0wsu",
+   "consumers": [
+    "seed_admit"
+   ],
+   "source": {
+    "script": "research/char_groups/pair_shape/train.py",
+    "trained_on": "本书两字刻形对"
+   }
+  },
+  {
+   "schema": "model/1",
+   "kind": "ids_unet",
+   "root": "repo",
+   "path": "config/groups/jue/unet.npz",
+   "size": 1034124,
+   "sha256": "ec9e2983c8ffb3f1ab5040fb5481fafeb5fe00cfb058f89284be808274829a19",
+   "level": "book",
+   "owner": "96mid1ogzk",
+   "consumers": [
+    "seed_admit"
+   ],
+   "source": {
+    "script": "research/m7/train_split.py",
+    "trained_on": "殿本本组人标切线（jue 39 格等），按册 5 折留出"
+   }
+  },
+  {
+   "schema": "model/1",
+   "kind": "ids_unet",
+   "root": "repo",
+   "path": "config/groups/yi_560/unet.npz",
+   "size": 1034352,
+   "sha256": "d2c32a4b87ca2e86c726ba25d9569e44d0a09261bafa264239f0d45b949fd7c7",
+   "level": "book",
+   "owner": "96mid1ogzk",
+   "consumers": [
+    "seed_admit"
+   ],
+   "source": {
+    "script": "research/m7/train_split.py",
+    "trained_on": "殿本本组人标切线（jue 39 格等），按册 5 折留出"
+   }
+  },
+  {
+   "schema": "model/1",
+   "kind": "glyph_cnn",
+   "root": "repo",
+   "path": "models/glyph_cnn_r4/best.pt",
+   "size": 19677074,
+   "sha256": "266ad5286dffe2f9becc49e5f9f81ccbe3fd572bb66fdeaa311d91b7409fd8ec",
+   "level": "book",
+   "owner": "96mid1ogzk",
+   "consumers": [
+    "rare_candidates",
+    "glyph_match"
+   ],
+   "source": {
+    "script": "scripts/train_glyph_cnn.py",
+    "trained_on": "殿本人裁字形＋字体字形（r5 与 r4 同配方，160→60 轮）",
+    "coupled": [
+     "clustering/variant_form.py FORM_EMB_GAP（r5 0.03）",
+     "books/<id>.yaml font.charset.escalate_threshold（r5 0.95）"
+    ],
+    "note": "换 checkpoint 要连着重标上面两个值，沿用旧值闸会静默关死（models/README.md）"
+   }
+  },
+  {
+   "schema": "model/1",
+   "kind": "glyph_cnn",
+   "root": "repo",
+   "path": "models/glyph_cnn_r5/best.pt",
+   "size": 19674706,
+   "sha256": "d2ce8bab0fd0e6a7c599ce49937d6050e5e24ce8fcc4ed9204c577f8d3cc883f",
+   "level": "book",
+   "owner": "96mid1ogzk",
+   "consumers": [
+    "rare_candidates",
+    "glyph_match"
+   ],
+   "source": {
+    "script": "scripts/train_glyph_cnn.py",
+    "trained_on": "殿本人裁字形＋字体字形（r5 与 r4 同配方，160→60 轮）",
+    "coupled": [
+     "clustering/variant_form.py FORM_EMB_GAP（r5 0.03）",
+     "books/<id>.yaml font.charset.escalate_threshold（r5 0.95）"
+    ],
+    "note": "换 checkpoint 要连着重标上面两个值，沿用旧值闸会静默关死（models/README.md）"
+   }
+  },
+  {
+   "schema": "model/1",
+   "kind": "pagetype",
+   "root": "repo",
+   "path": "models/pagetype/pagetype_v1.joblib",
+   "size": 57633,
+   "sha256": "f44043ef255116c8675cca3ca63fee745d79b4686569eaf07587df72f6c3e752",
+   "level": "book",
+   "owner": "96mid1ogzk",
+   "consumers": [
+    "border_detect_gate"
+   ],
+   "source": {
+    "script": "scripts/pagetype_model_train.py",
+    "trained_on": "殿本 vol01、vol02 页型金标",
+    "meta": "models/pagetype/pagetype_v1.json"
+   }
+  },
+  {
+   "schema": "model/1",
+   "kind": "pagetype",
+   "root": "repo",
+   "path": "models/pagetype/pagetype_v1.json",
+   "size": 1273,
+   "sha256": "bb57d4206db450c3f89d67c2aaf0f19f8f9bc5b84191dbf28785027e51093e4b",
+   "level": "book",
+   "owner": "96mid1ogzk",
+   "consumers": [
+    "border_detect_gate"
+   ],
+   "source": {
+    "script": "scripts/pagetype_model_train.py",
+    "trained_on": "殿本 vol01、vol02 页型金标",
+    "meta": "models/pagetype/pagetype_v1.json"
+   }
+  },
+  {
+   "schema": "model/1",
+   "kind": "partition_unet",
+   "root": "repo",
+   "path": "models/partition_unet_v2/model.pt",
+   "size": 11099098,
+   "sha256": "938f2e20f7cb3e4485dda82f58b71021e4ddc9427de34c99972a1ffcc54ca48f",
+   "level": "global",
+   "owner": "global",
+   "consumers": [
+    "cut_select"
+   ],
+   "source": {
+    "script": "research/touch_resolve/train_partition_unet_v2.py",
+    "trained_on": "合成粘连对（synth_pairs.py），零人工标注"
+   }
+  },
+  {
+   "schema": "model/1",
+   "kind": "rr_clf",
+   "root": "repo",
+   "path": "models/rr_clf/forest.npz",
+   "size": 324006,
+   "sha256": "6c5c7916884efa72e741ebfc7e15fc072b5a561610a96ec6760a7d778cab3c4b",
+   "level": "book",
+   "owner": "96mid1ogzk",
+   "consumers": [
+    "seed_admit"
+   ],
+   "source": {
+    "script": "research/char_groups/rr/export_forest.py",
+    "trained_on": "殿本 vol02–03、05–10 入人八格（不含 vol04、强真值格）",
+    "meta": "models/rr_clf/meta.json"
+   }
+  },
+  {
+   "schema": "model/1",
+   "kind": "rr_clf",
+   "root": "repo",
+   "path": "models/rr_clf/meta.json",
+   "size": 418,
+   "sha256": "f38471bac67b591e6030183efac89a261a07eac750967f93055693d3cc202382",
+   "level": "book",
+   "owner": "96mid1ogzk",
+   "consumers": [
+    "seed_admit"
+   ],
+   "source": {
+    "script": "research/char_groups/rr/export_forest.py",
+    "trained_on": "殿本 vol02–03、05–10 入人八格（不含 vol04、强真值格）",
+    "meta": "models/rr_clf/meta.json"
+   }
+  },
+  {
+   "schema": "model/1",
+   "kind": "shadow_gate",
+   "root": "repo",
+   "path": "models/shadow_admit/shadow_gate_v1.joblib",
+   "size": 116320,
+   "sha256": "7278137141d108520db4a542c2bf51a4a99887945394132e4e2d5a9aa569c881",
+   "level": "book",
+   "owner": "96mid1ogzk",
+   "consumers": [
+    "seed_admit"
+   ],
+   "source": {
+    "script": "scripts/shadow_gate_train.py",
+    "trained_on": "殿本 vol02、vol03 人裁（v2：1,737 格）",
+    "meta": "models/shadow_admit/shadow_gate_v2.json"
+   }
+  },
+  {
+   "schema": "model/1",
+   "kind": "shadow_gate",
+   "root": "repo",
+   "path": "models/shadow_admit/shadow_gate_v1.json",
+   "size": 954,
+   "sha256": "4fa64cf4dd7c4833ec64f6008d814fc645ff568c63ecbbc8dc8972720c80c61e",
+   "level": "book",
+   "owner": "96mid1ogzk",
+   "consumers": [
+    "seed_admit"
+   ],
+   "source": {
+    "script": "scripts/shadow_gate_train.py",
+    "trained_on": "殿本 vol02、vol03 人裁（v2：1,737 格）",
+    "meta": "models/shadow_admit/shadow_gate_v2.json"
+   }
+  },
+  {
+   "schema": "model/1",
+   "kind": "shadow_gate",
+   "root": "repo",
+   "path": "models/shadow_admit/shadow_gate_v2.joblib",
+   "size": 188775,
+   "sha256": "f4c6f41e528c06e6a79c8d2c7ce67c24bcbeb9ad73db3ccb9196bf779fc3d1bd",
+   "level": "book",
+   "owner": "96mid1ogzk",
+   "consumers": [
+    "seed_admit"
+   ],
+   "source": {
+    "script": "scripts/shadow_gate_train.py",
+    "trained_on": "殿本 vol02、vol03 人裁（v2：1,737 格）",
+    "meta": "models/shadow_admit/shadow_gate_v2.json"
+   }
+  },
+  {
+   "schema": "model/1",
+   "kind": "shadow_gate",
+   "root": "repo",
+   "path": "models/shadow_admit/shadow_gate_v2.json",
+   "size": 917,
+   "sha256": "aca920f9d644240d03b4cae4f359bd73fadba43ab0fed8caad36d15fa4b15077",
+   "level": "book",
+   "owner": "96mid1ogzk",
+   "consumers": [
+    "seed_admit"
+   ],
+   "source": {
+    "script": "scripts/shadow_gate_train.py",
+    "trained_on": "殿本 vol02、vol03 人裁（v2：1,737 格）",
+    "meta": "models/shadow_admit/shadow_gate_v2.json"
+   }
+  }
+ ],
+ "external": {
+  "sikuroberta": {
+   "kind": "lm_encoder",
+   "level": "global",
+   "owner": "global",
+   "repo": "SIKU-BERT/sikuroberta",
+   "revision": "bb25260d5c321924fe4fb353c09191c0aaf5c5c6",
+   "consumers": [
+    "seed_admit"
+   ],
+   "note": "L2 小头的底座；换 revision 要重训小头"
+  }
+ },
+ "digest": "model-1044c94579cb7f5d"
+}

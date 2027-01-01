@@ -1,0 +1,20 @@
+{
+ "corpus_version": 2,
+ "created": "2026-11-06",
+ "built_with": {
+  "cv_version": "0.6.12",
+  "cv_commit": "1c6955e0"
+ },
+ "note": "02:66 整理本「誰能川馬予」改「誰能馴予」（殆知阁拆字错，SJ 11-06）；底库 b19（cv v0.6.12）",
+ "base": 19,
+ "items": [
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/shiji_wyg_daizhige.txt",
+   "size": 3526838,
+   "sha256": "9e2b548450a097b1f139f4421e9b83160a45707cd15b3d3fe12c1bf6cfad4088",
+   "store": "r2"
+  }
+ ]
+}

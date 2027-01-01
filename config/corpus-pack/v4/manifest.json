@@ -1,0 +1,20 @@
+{
+ "corpus_version": 4,
+ "created": "2026-11-15",
+ "built_with": {
+  "cv_version": "0.6.12",
+  "cv_commit": "1c6955e0"
+ },
+ "note": "撤回 v3：整理本内容回到 v2（sha 9e2b5484，同 v2 清单原样，底库 b19 照旧）。v3 改了书库唯一一份文件，钉 v2 的册（总号 5）起跑 CorpusDrift（SJ r65 #4210/#4213）。占位码改〓留待 SJ 换钉时另出新版（A20 11-15）",
+ "base": 19,
+ "items": [
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/shiji_wyg_daizhige.txt",
+   "size": 3526838,
+   "sha256": "9e2b548450a097b1f139f4421e9b83160a45707cd15b3d3fe12c1bf6cfad4088",
+   "store": "r2"
+  }
+ ]
+}

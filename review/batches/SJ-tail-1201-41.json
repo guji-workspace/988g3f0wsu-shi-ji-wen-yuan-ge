@@ -1,0 +1,19 @@
+{
+ "id": "SJ-tail-1201-41",
+ "title": "SJ-tail-1201-41",
+ "step": "char_decide",
+ "kind": "confirm",
+ "book": null,
+ "transport": "server",
+ "url": null,
+ "shard": null,
+ "cards_ref": null,
+ "n_cards": 0,
+ "options": [],
+ "status": "harvested",
+ "created_at": 1796104480.6237204,
+ "harvested_at": null,
+ "n_events": 1,
+ "n_consumed": 1,
+ "notes": "控制台直连裁决自动登记"
+}

@@ -1,0 +1,20 @@
+{
+ "corpus_version": 7,
+ "created": "2026-11-17",
+ "built_with": {
+  "cv_version": "0.7.50",
+  "cv_commit": "26c8cd66"
+ },
+ "note": "SJ r76 语料总号 10：A23 占位符新整理本（Sheldon 11-17 定）：私用码换真字 347（含 EA81 鳳 2 处）、认不出写 ▣ 82（私用码图片字 16＋缅文占位 66）、新〓 0；行数、逐行字数与 v6 同；v6 的 9 处回写保留。底库 b28。试算包 ai-team domain/CV/交接/史記及四库占位符分析-2026-11-17/",
+ "base": 28,
+ "items": [
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/shiji_wyg_daizhige.txt",
+   "size": 3526771,
+   "sha256": "e6de90f58359771de8b6a6b7eee4bb9f2a20b542a72311e5777892ae541cb23a",
+   "store": "r2"
+  }
+ ]
+}

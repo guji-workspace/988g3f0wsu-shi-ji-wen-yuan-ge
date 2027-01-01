@@ -1,0 +1,112 @@
+# 《史記》文淵閣四庫全書本：全部册共用。半叶八行、每行 21 字（殆知阁 geom：cap 21、ncol 8），大字正文夹双行小注。
+# 身份与册号（2026-11-02 A31 统一册号，见 cv open_guji_cv/core/volume_id.py）：册名 01–42 即册序
+book_id: 988g3f0wsu
+groups: {config: wenyuange@9, glyph: [wyg]}   # 12-07 改钉 @9（CV2：组 v9＝@8＋cut_gate{cell_quality cellq_v2, seam_mask true, quality_hold_cell 0}；书层三个同值 cut_gate 键已删；foreign_hold_nb 0.3 留（cv 缺省是 0，删了拦截档 7/2→0/0）；cut-gate-cell 史記删前删后旗 67/74、误报 38/1169；出过 v0.1 的册只标过期不重跑）；12-05 改钉 @8（CV0：组 rev 2177821＝@7＋border_detect.crop_fix true、vline_track false，史記 03/42 A/B 不变坏；书层原无这两键；出过 v0.1 的册只标过期不重跑）；12-01 改钉 @7（CV3：组共用 glyph_sim_wyg＋guard_pairs，书层 sim_model 已删）；12-01 改钉 @6（CV0：group_flow_exclude 加 ry）；CV0 11-29 组名改拼音（用户定）：wyg@1→wenyuange@1 键值相同、42 册逐册零差；字形组 wyg 待字形库线定；与组同值的键暂不删
+book_title: 史記（欽定四庫全書文淵閣本）
+volume_width: 2          # 全书册数定位数（用户 11-27）
+edition: keben
+corpus: 13                # 11-30 按 cv 0.10.3 重出：钉子账总号 13 = 底库 b36 + 书库 v9（同 v8）；11-30 GUJI-778：钉子账总号 12 = 底库 b34 + 书库 v8（加维基文库三家註补缺本）；11-24 v0.2 整书轮：钉子账总号 11 = 底库 b34（#1771 never_group 8 对）+ 书库 v7；               # 11-17 r76：钉子账总号 10 = 底库 b28 + 书库 v7（A23 占位符新整理本）；11-16 v0.1 验收轮：钉子账总号 9 = 底库 b28 + 书库 v6（〓 9 处回写真字）；11-15 r71：钉子账总号 8 = 底库 b28（v0.7.41 #1565）+ 书库 v3；11-15 r70：钉子账总号 7 = 底库 b26（v0.7.39 sb 卜否决 #1558）+ 书库 v3；11-15 r67：钉子账总号 6 = 底库 b22 + 书库 v3（42 册统一）；此前 4 = b21 + v2
+model: 2                 # 模型总号（guji model build 出 m1／m2，2026-11-04 A20；core/model_pack.py）
+expected_cols: 8
+chars_per_line: 21
+references:
+  - file: shiji_wyg_daizhige.txt
+    quality: best
+    label: 殆知阁文渊阁光盘版
+    line_is_column: true
+    form: column
+    script: faithful
+    accuracy: very_high
+    accuracy_evidence: "CV0 11-27 史記 03 定字 49,965 格一致 99.988%，下限 99.958%"
+  - file: shiji_wikisource_sjzj.txt   # 11-30 GUJI-778 补缺本：只在主参校本缺字位上按上下文找字
+    label: 维基文库三家註
+    form: text
+    accuracy: mid
+    use: fill
+params:
+  column_warp:
+    top_layers: 1          # cv #2203：切字上端只剥一层（框型两层只给 border_detect 判）；12-24 由 42 册各写一行上移书层
+  border_detect:   # 11-30 由书仓 code/defaults.yaml 迁入（CV0／CV2 样页 A/B 发现漏迁；书仓 code/ 停用后以此为准）
+    top_weak_ratio: 0.45
+    top_weak_floor: 0.25
+  align_ref:
+    # 2026-11-07 Sheldon 定（第 7 轮，cv #1216）：坐标对位冲突闸不把共识 same 当库 same（史記 r18 空格位「○」整列退回）。
+    coord_consensus_not_same: true
+  context_decide:
+    # 2026-11-07 Sheldon 定（第 7 轮，cv #1216）：共识升档的 same 照 unsure 交上下文裁决（全唐文 r15 簡 等 35 格），配 seed_admit.consensus_fallback。
+    consensus_as_unsure: true
+  # 12-06 cv 0.10.34 #2683 3b 缺省开通用组与字形分析，史記保旧（出过 v0.1、不重跑；要开先 A/B）
+  glyph_near:
+    universal: false
+  glyph_analyzer:
+    enabled: false
+  glyph_match:
+    stages: {pair: {model: models/pair_clf_wyg/pair_clf.json, final: true}}   # 12-15 放开终判（用户令）：组 @9 无此键，史記不升组版本（v10–v19 含切分闸类键，要 A/B），书层直接挂组共用 pair_clf_wyg
+    # 12-01 删书层 sim_model（glyph_sim_shiji），改用组层 wenyuange@7 的 glyph_sim_wyg（CV3，Sheldon 12-01 定）；原 11-24 v0.2 起用史記专训模型。
+    # 5a kNN 每字限额＋共识升档按书重标（Sheldon 11-06 定开；A23 比对基准第十、十一节）：
+    # 首选字验 5 个刻例、其余字各 2 个，候选里有真对手；共识升档 cov≥0.95、比次优异字高≥0.05、该字≥1 例人裁。
+    # 史記 01 册 A/B：5a same 1691→2783 格、人裁难格精度 87.6→94.2%；送审 148→156（多出来的是候选里有了真对手的格）。
+    # 2026-11-07 Sheldon 定（第 7 轮）：限额放宽到 k15、首选字 10 个、其余字各 3 个——其余各 2 个时真字只验 2 例、分被压，
+    # 首位换形近字（天→夭、干→于），史記对位断开；01 册对位净丢 −44→−3，基准 rank@1 不降（A23 比对基准第十二节）。
+    knn_k: 15
+    knn_per_char: 3
+    knn_per_char_top: 10
+    consensus_cov: 0.95
+    consensus_margin: 0.05
+    consensus_min_confirmed: 1
+    # 12-01 CV0（cv #2285 near_shape 改缺省开）：写 false 保升钉前行为、指纹不变；上面六键是史記 11-07 起自定的值，与 #2285 新缺省同，照留
+    near_shape: false
+  char_decide:
+    ref_carved_pairs: "圖圗,冀兾,凡凢,來来,卷巻,彊疆,解觧,勢𫝑,戶户,贊賛,恥耻,挾挟,冡冢>冡,嵗歲>嵗,𣏌杞>𣏌,睢雎,𭣣收"   # 12-11 SJ-batch（GM3 465725e 放行闸改读书层）：按刻形记的字对，前 12 对抄 manager tools/dianjiao/carve_pairs/史記.tsv，冡冢（12-08）、嵗歲、𣏌杞（12-04）是本书口径，睢雎、𭣣收（12-16 SJ 金标，GM3 定双向）；不写「>取」，cv 解析时跳过、只给放行闸拦（不改 char_decide 取字）
+    semantic_extra: "圗=圖"   # 11-30 由书仓 code/defaults.yaml 迁入（CV0／CV2 样页 A/B 发现漏迁；书仓 code/ 停用后以此为准）（k19 起）
+    human_by_u: true   # 2026-11-30 CV4 #2205：人裁按 u 绑（史記 a 类 436 条 u-only 事件靠它读到）
+    human_u_prefer: true   # 12-02 CV0（cv #2262，0.10.15 已含）：带 u 的人裁有框也按 u 绑；GM2 报告史記 140 格人裁因图指纹对不上丢失（02 册 115、03 册 20）
+    group_flow_provisional_skip: [sui]   # 11-30 CV4 #2241（cv 0.10.4）：嵗/歳 取消暂归一后，歲组拆不开的格照旧留人审，不再暂归一
+    ruling_by_u: true   # CV0 11-25 u 项目 T3：裁定窗口键没中按字格永久编号 u 查（Sheldon 11-25「尽快完成转换」；殿本要 cv ≥0.7.102、史記 ≥0.7.103、全唐文 ≥0.7.104）
+    # 2026-11-07 Sheldon 定（第 7 轮，cv #1216，要 cv ≥7fceb27）：共识升档的 same 退回原档——库字≠对位整理本字（或整理本缺字）时按 unsure 走原通道；配 context_decide.consensus_as_unsure。
+    consensus_fallback: true
+    # 2026-11-07 A24 #1234（seed_admit 1.63，随 v0.6.17）：备选格网多出无坐标字的格就不换列（史記 r18 02:106:7 整列夹注错位）；总览定 r19 开，A31 冻结期例外。
+    alt_require_matched: true
+    # 2026-11-07 A24 Z02 判法打架（Sheldon 定「先都开」；cv #1205，要 cv ≥dev 合入 #1205 之后）：复核时放行字＝整理本、反对只有弱图像票 → 不降审（留痕 dissent_keep）；补放／联合判卡住且整理本字＝本组解法所给字、反对只有图像路 → 取之（留痕 ref_pair）。rr、ry 不开（图像不稳）。回退：删这四行重落 seed_admit。
+    group_flow_dissent_keep: [em, fc, ly, wj, yh, yt, js, zh, yr, sb]
+    group_flow_ref_pair: [men, chuo, zy, yr, wm, zh, ts, sy, rm]
+    # 2026-11-07 A24 Z02 按新码重做（Sheldon「都按建议来」；cv #1223，seed_admit 1.60）：入人八 rr 加进上面两个名单，但要本组文意同意（group_flow_ctx_agree，整理本24对3错、「整理本＝文意」9格8对0错）；dissent_l1：复核时只有 L1 规则孤证反对、整理本×ids 同意放行字不降审（新旧标签并集19格0错）。回退：删这两行重落 seed_admit，并把 rr 从上面两个名单拿掉。
+    # 11-07 07:45Z 已回退 rr（上面两个键去掉 rr）：史记无金标，「都按建议来」未单独批准史记；总览＋A31 定。
+    group_flow_ctx_agree: [rr]
+    group_flow_dissent_l1: [zh, yh, yt, js, sb]
+    # 2026-11-04 A24：旧缺省全集 183 组显式写入（cv#1039 改缺省为不含殿本码位组 cp_* 之前），与旧缺省逐字相同、参数指纹不变
+    # 2026-11-12 r44 总览定（cv v0.7.11 #1413）：183 组显式清单末尾追加 zw（丈文组，点名才开；不换 generic_flow_names，免丢 cp_*）
+    group_flow: [jys, ry, rr, wxs, ss, wm, ts, ly, dt, wj, zh, yh, xz, wyu, yt, rm, mz, yr, sb, js, em, fc, mb, yi_560, dian, chen, shen, zhi, can, ji, qing, hui, kan, jiw, qx, dx, zx, qy, wei, shuo, xu, ce, jiao, qik, lih, jue, lv, zy, sy, sz, gm, xb, weiw, shan, di, nei, chu, juan, wan, huo, kui, lie, lei, cuan, lang, zheng, cek, cp_ji4, cp_ji2, cp_ye, cp_xun2, cp_li2, cp_bao3, cp_tai4, cp_bu4, cp_xu1, cp_zhen1, cp_heng2, cp_mei3, cp_jie2, cp_yin3, cp_bu3, cp_sou1, cp_ping2, cp_xu4, cp_kou4, cp_ming2, cp_fei1, cp_she4, cp_su4, cp_yang4, cp_jing1, cp_feng4, cp_ta4, cp_shu4, cp_yu4, cp_yan2, cp_hui1, cp_jiu1, cp_fa4, cp_shu4b, cp_huai2, cp_han2, cp_yi3, cp_lu4, cp_sui4, cp_yin3b, cp_lu4b, cp_shou4, cp_zan4, cp_mo4, cp_lian2, cp_lian2b, cp_chu3, cp_shuang1, cp_shu4c, cp_dou4, cp_yan4, cp_gao1b, cp_sheng2, cp_xie2, cp_yuan4, cp_xiao3, cp_kuan1, cp_zeng1, cp_zao3, cp_feng4b, cp_mao4, cp_gao1, cp_du2, cp_li2b, cp_yin3c, cp_huang1, cp_fen1, kgc, tsh, qin, kou, shang, gai, ba, zhun, mi, zhuan, sang, bian, suo, suan, guanm, shi, fa, pai, qi, sui, li, mn, yinv, xian, shu, ning, yao, jim, xun, jian, chi, bi, huiq, xuan, xiang, weim, bie, fu, zhen, guang, men, chuo, xjz, yz, guan, hou, liang, ci, feng, zw]
+    # 2026-11-11 总览定（字形线核 rounds/r37/coord_dissent核对.md：多退 18 格，12 格原放行字错、5 格异体，无放行对参校错的非异体格）：补放通道遇硬疑问不再按现役字放回，落人审。r38 起。
+    ref_lib_coord_dissent: true
+    edge_pair_group_seam: false   # 11-07 第6轮三书同跑：关，保与 r17 可比（cv seed_admit 缺省开）
+    # 2026-11-09 Sheldon 定四层迭代先只做切分：p_ref 六键、group_flow_llm_half_groups 延后（原文见 /mnt/project-files/shiji/rounds/r20/book_defaults_延后层.md）。
+    # 宽高相关（group_flow_lift_shape_ratio、fold_*）Sheldon 11-08 定先不开。
+  # det_warp、cut_judge 11-14 删：k11 起由书仓 code/defaults.yaml 给（r61 42 册已 k11）
+  cut_gate:
+    # 12-07 cell_quality/seam_mask/quality_hold_cell 改由组 wenyuange@9 给（同值，书层已删）
+    foreign_hold_nb: 0     # 12-10 改 0（Book T31，CV0 复核同意）：只打外来墨旗、不拦。依据 open-guji-dataset cut-foreign 0.4.0（12da9e4，**AI 看图标签**，非人标）：15/20/30/35/38 册 78 格，nb≥0.3 且 own_h≥0.45 查准 2/12、调高不变好；原 0.3 只凭 42 册 7 格（6/7）。出过 v0.1 的册只标过期不重跑
+    quality_hold_cell: 0.8 # 12-10 同时开字框质量拦截档（CV0 定二选一取②：书层写、不动组钉 wenyuange@9；组 @12 起也是 0.8，Sheldon 12-09 已同意）；覆盖组 @9 的 0
+  cell_shrink:
+    speck_clean: {}   # 11-30 字格去噪（CV2；史記好转 24、变坏 0，cv 0.10.8）。已出册不重跑
+  row_segment:
+    # jiazhu_net 用 cv 0.10.27 缺省（v3 开）：12-03 02 册 6 页开关比对只差 102:6 一列，开的对（关了列首「數尺」记空）
+    jiazhu_pair_check: false   # 11-30 CV2：cv #2287 拟改缺省开，史記 42:117:1 第 11 格双行小注会被并成大字，书层关
+    # 11-30 字间界线判官全书开（CV0 同意；03、42 先试：沙箱 14 页 112 列变 13、压字线改到字缝 3 列、变坏 0；新金标 cut-2d 0.858→0.906 好 15 坏 0）。已出册不重跑
+    boundary_net: boundary_net_shiji_v1
+    boundary_net_p: 0.05
+    boundary_net_mixed: true
+    boundary_net_swap: 2
+    # 卷端标题列（卷题、撰者行、篇题）按整理本字数切（books/shiji_wyg/roster_segment.header_cols）；11-06 从 01–10 册挪来，全书共用
+    header_ref_flag: true          # 11-30 由书仓 code/defaults.yaml 迁入（CV0／CV2 样页 A/B 发现漏迁；书仓 code/ 停用后以此为准）
+    roster_top_dash: true
+    roster_seal_despeckle: 6     # 大印压着的卷端标题列去印点（cv #864）
+    roster_seal_trim_extra: 4
+    roster_ref_corpus: daizhige
+    roster_ref_pins: page_pins.jsonl
+
+# ── 版框框型规则（2026-11-23 CV1；cv #1813，layout-gold 79 页验证）──────────────────────────────
+# 框型是书的版式，不逐页猜：算法只量外框位置和粗细。frame_layers 也被 column_warp／row_boundaries 读。
+# side_frame：纸边侧（远离版心、有外框）按页码奇偶；靠版心一侧没有外框。outer_gap（实测先验）不许写在这里，按册写在 books/*.yaml 里。
+# frame_layers 已撤（11-24 SJ 沙盒：top:2 使列上框下移约 24px、首字横笔被切，史記上方多数页无第二道内线）
+side_frame: {odd: left, even: right}   # 奇页纸边在左，偶页在右（与殿本相反）

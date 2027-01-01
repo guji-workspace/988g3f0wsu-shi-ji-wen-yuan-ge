@@ -1,0 +1,20 @@
+{
+ "corpus_version": 3,
+ "created": "2026-11-14",
+ "built_with": {
+  "cv_version": "0.7.37",
+  "cv_commit": "30a4ba64"
+ },
+ "note": "殆知阁缺字图占位码（缅甸文 U+1001–U+100A）73 处改 〓，一字换一字、字节数不变（A31 11-14 备案，A20 修）",
+ "base": 24,
+ "items": [
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/shiji_wyg_daizhige.txt",
+   "size": 3526838,
+   "sha256": "5888643e32d1b1ec01e61ddc665a704b6d377ca2719818a0408b11acf491e0ef",
+   "store": "r2"
+  }
+ ]
+}

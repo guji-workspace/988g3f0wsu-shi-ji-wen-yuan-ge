@@ -1,0 +1,19 @@
+{
+ "id": "H-web-05-2026-12-05-0206",
+ "title": "H-web-05-2026-12-05-0206",
+ "step": "char_decide",
+ "kind": "confirm",
+ "book": null,
+ "transport": "server",
+ "url": null,
+ "shard": null,
+ "cards_ref": null,
+ "n_cards": 0,
+ "options": [],
+ "status": "harvested",
+ "created_at": 1796436668.721605,
+ "harvested_at": null,
+ "n_events": 2,
+ "n_consumed": 2,
+ "notes": "控制台直连裁决自动登记"
+}

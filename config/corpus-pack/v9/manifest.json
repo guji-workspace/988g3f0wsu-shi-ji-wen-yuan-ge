@@ -1,0 +1,28 @@
+{
+ "corpus_version": 9,
+ "created": "2026-11-30",
+ "built_with": {
+  "cv_version": "0.10.3",
+  "cv_commit": "860b9440"
+ },
+ "note": "SJ 11-30：底库 b36（cv v0.10.3 860b9440，含 #2079 variants）＋书库同 v8（殆知阁＋维基三家註补缺本，sha 同）；CV0/GM2 11-30 要求按 0.10.3 重出",
+ "base": 36,
+ "items": [
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/shiji_wikisource_sjzj.txt",
+   "size": 3003573,
+   "sha256": "7b2306758892ecee8a8fdbef565625772f40b22af968d05ae3f234e3197c3760",
+   "store": "r2"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/shiji_wyg_daizhige.txt",
+   "size": 3526771,
+   "sha256": "e6de90f58359771de8b6a6b7eee4bb9f2a20b542a72311e5777892ae541cb23a",
+   "store": "r2"
+  }
+ ]
+}

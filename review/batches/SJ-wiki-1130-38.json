@@ -1,0 +1,19 @@
+{
+ "id": "SJ-wiki-1130-38",
+ "title": "SJ-wiki-1130-38",
+ "step": "char_decide",
+ "kind": "confirm",
+ "book": null,
+ "transport": "server",
+ "url": null,
+ "shard": null,
+ "cards_ref": null,
+ "n_cards": 0,
+ "options": [],
+ "status": "harvested",
+ "created_at": 1796018365.1015804,
+ "harvested_at": null,
+ "n_events": 11,
+ "n_consumed": 11,
+ "notes": "控制台直连裁决自动登记"
+}

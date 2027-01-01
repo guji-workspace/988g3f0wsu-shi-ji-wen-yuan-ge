@@ -1,0 +1,20 @@
+{
+ "corpus_version": 5,
+ "created": "2026-11-15",
+ "built_with": {
+  "cv_version": "0.7.37",
+  "cv_commit": "30a4ba64"
+ },
+ "note": "内容同 v3（sha 5888643e，缅文占位 73 处记〓）。v4 是 A20 误撤回（未见 r67 已把 42 册钉到总号 6＝b22＋v3），本版恢复 v3 内容（A20 11-15）",
+ "base": 24,
+ "items": [
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/shiji_wyg_daizhige.txt",
+   "size": 3526838,
+   "sha256": "5888643e32d1b1ec01e61ddc665a704b6d377ca2719818a0408b11acf491e0ef",
+   "store": "r2"
+  }
+ ]
+}

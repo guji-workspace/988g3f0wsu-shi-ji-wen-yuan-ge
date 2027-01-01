@@ -1,0 +1,28 @@
+{
+ "corpus_version": 8,
+ "created": "2026-11-30",
+ "built_with": {
+  "cv_version": "0.7.50",
+  "cv_commit": "26c8cd66"
+ },
+ "note": "SJ 11-30：书库 v7＋维基文库史記三家註（第二参校本 shiji_wikisource_sjzj.txt，use: fill，GUJI-778）；殆知阁语料逐字节同 v7（sha 同）",
+ "base": 34,
+ "items": [
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/shiji_wyg_daizhige.txt",
+   "size": 3526771,
+   "sha256": "e6de90f58359771de8b6a6b7eee4bb9f2a20b542a72311e5777892ae541cb23a",
+   "store": "r2"
+  },
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/shiji_wikisource_sjzj.txt",
+   "size": 3003573,
+   "sha256": "7b2306758892ecee8a8fdbef565625772f40b22af968d05ae3f234e3197c3760",
+   "store": "r2"
+  }
+ ]
+}

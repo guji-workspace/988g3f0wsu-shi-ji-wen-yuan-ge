@@ -1,0 +1,117 @@
+{
+ "rows": [
+  {
+   "n": 2,
+   "global": 19,
+   "book": 2,
+   "vol": null,
+   "date": "2026-11-07",
+   "note": "迁移：原 corpus: 2",
+   "legacy_token": true
+  },
+  {
+   "n": 3,
+   "global": 20,
+   "book": 2,
+   "vol": null,
+   "date": "2026-11-07",
+   "note": "底库改 b20（rev 880824，cv 8e28925；v0.6.16 改 groups rules.yaml，b19 CorpusDrift）"
+  },
+  {
+   "n": 4,
+   "global": 21,
+   "book": 2,
+   "vol": null,
+   "date": "2026-11-07",
+   "note": "底库改 b21（rev 881731，cv v0.6.17 b66ce03 带回 #1186，b20 漂移；第7轮 r19）"
+  },
+  {
+   "n": 5,
+   "global": 22,
+   "book": 2,
+   "vol": null,
+   "date": "2026-11-12",
+   "note": "底库改 b22（rev 972062，cv rc/v0.7.11 2933678b，多 zw/rules.yaml；r44 zw 专轮，SJ 11-12）"
+  },
+  {
+   "n": 6,
+   "global": 22,
+   "book": 3,
+   "vol": null,
+   "date": "2026-11-15",
+   "note": "r67：书库 v3（缅文占位 73 处记〓）"
+  },
+  {
+   "n": 7,
+   "global": 26,
+   "book": 3,
+   "vol": null,
+   "date": "2026-11-15",
+   "note": "r70：底库 b26（v0.7.39 sb 卜否决）＋书库 v3"
+  },
+  {
+   "n": 8,
+   "global": 28,
+   "book": 3,
+   "vol": null,
+   "date": "2026-11-15",
+   "note": "r71：底库 b28（v0.7.41 sb 卜否决补 4 条）＋书库 v3"
+  },
+  {
+   "n": 9,
+   "global": 28,
+   "book": 6,
+   "vol": null,
+   "date": "2026-11-16",
+   "note": ""
+  },
+  {
+   "n": 10,
+   "global": 28,
+   "book": 7,
+   "vol": null,
+   "date": "2026-11-17",
+   "note": "r76：底库 b28＋书库 v7（A23 占位符新整理本，Sheldon 11-17）"
+  },
+  {
+   "n": 11,
+   "global": 34,
+   "book": 7,
+   "vol": null,
+   "date": "2026-11-24",
+   "note": "v0.2 整书轮：底库 b34（b31＋#1771 never_group 8 对，cv v0.7.98）＋书库 v7"
+  },
+  {
+   "n": 12,
+   "global": 34,
+   "book": 8,
+   "vol": null,
+   "date": "2026-11-30",
+   "note": "11-30 GUJI-778：底库 b34＋书库 v8（加维基文库三家註补缺本 use: fill；殆知阁语料逐字节同 v7）"
+  },
+  {
+   "n": 13,
+   "global": 36,
+   "book": 9,
+   "vol": null,
+   "date": "2026-11-30",
+   "note": "11-30 按 cv 0.10.3 重出：底库 b36（#2079 variants）＋书库 v9（同 v8：殆知阁＋维基三家註补缺本）；CV0/GM2 定"
+  },
+  {
+   "n": 14,
+   "global": 37,
+   "book": 9,
+   "vol": null,
+   "date": "2026-12-02",
+   "note": "12-02 换钉 cv 0.10.16（b37 卜↔⺊，CV0）"
+  },
+  {
+   "n": 15,
+   "global": 38,
+   "book": 9,
+   "vol": null,
+   "date": "2026-12-06",
+   "note": ""
+  }
+ ]
+}

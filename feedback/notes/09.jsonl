@@ -1,0 +1,1 @@
+{"book": "09", "u": 1864, "cell": "09:171:4:12", "batch": "sj-ai-1127", "trace": [{"level": "L2", "model": "claude-opus-5-5", "char": "二", "conf": "low", "why": "L2 正序二(low：紀年難核，暫取二)倒序二(mid：昭公無三十六年)；现字二；考證段无对位本，未升L3；未看图。", "s": "倾向二·低；两路同；与现字同", "status": "unsure", "evidence": [], "log": []}], "cands": ["二", "三"]}

@@ -1,0 +1,20 @@
+{
+ "corpus_version": 1,
+ "created": "2026-10-28",
+ "built_with": {
+  "cv_version": "0.5.30",
+  "cv_commit": "5e09d6bb"
+ },
+ "note": "",
+ "base": 15,
+ "items": [
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/shiji_wyg_daizhige.txt",
+   "size": 3526841,
+   "sha256": "daa216e16390b934b60ba3374a6b7cbf13f05741bccfdd168094b6515fe9874d",
+   "store": "r2"
+  }
+ ]
+}

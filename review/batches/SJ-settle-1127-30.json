@@ -1,0 +1,19 @@
+{
+ "id": "SJ-settle-1127-30",
+ "title": "SJ-settle-1127-30",
+ "step": "seed_admit",
+ "kind": "confirm",
+ "book": null,
+ "transport": "server",
+ "url": null,
+ "shard": null,
+ "cards_ref": null,
+ "n_cards": 0,
+ "options": [],
+ "status": "harvested",
+ "created_at": 1795753801.0857105,
+ "harvested_at": null,
+ "n_events": 8,
+ "n_consumed": 8,
+ "notes": "控制台直连裁决自动登记"
+}
