@@ -677,7 +677,7 @@
 {"char": "升", "edition_tag": "988g3f0wsu", "ids": null, "n_confirmed": 21, "semantic": "升", "status": "stable", "unicode_cp": 21319, "updated_at": "2026-11-26T20:09:52+00:00"}
 {"char": "午", "edition_tag": "988g3f0wsu", "ids": null, "n_confirmed": 24, "semantic": "午", "status": "stable", "unicode_cp": 21320, "updated_at": "2026-11-26T20:12:22+00:00"}
 {"char": "卉", "edition_tag": "988g3f0wsu", "ids": null, "n_confirmed": 4, "semantic": "卉", "status": "stable", "unicode_cp": 21321, "updated_at": "2026-11-19T21:39:21+00:00"}
-{"char": "半", "edition_tag": "988g3f0wsu", "ids": null, "n_confirmed": 24, "semantic": "半", "status": "stable", "unicode_cp": 21322, "updated_at": "2026-12-08T20:00:38+00:00"}
+{"char": "半", "edition_tag": "988g3f0wsu", "ids": null, "n_confirmed": 23, "semantic": "半", "status": "stable", "unicode_cp": 21322, "updated_at": "2026-12-08T20:00:38+00:00"}
 {"char": "卑", "edition_tag": "988g3f0wsu", "ids": null, "n_confirmed": 25, "semantic": "卑", "status": "stable", "unicode_cp": 21329, "updated_at": "2026-12-08T20:00:53+00:00"}
 {"char": "卒", "edition_tag": "988g3f0wsu", "ids": null, "n_confirmed": 26, "semantic": "卒", "status": "stable", "unicode_cp": 21330, "updated_at": "2026-12-08T20:02:13+00:00"}
 {"char": "卓", "edition_tag": "988g3f0wsu", "ids": null, "n_confirmed": 23, "semantic": "卓", "status": "stable", "unicode_cp": 21331, "updated_at": "2026-12-08T19:56:47+00:00"}
@@ -963,7 +963,7 @@
 {"char": "團", "edition_tag": "988g3f0wsu", "ids": null, "n_confirmed": 2, "semantic": "團", "status": "sparse", "unicode_cp": 22296, "updated_at": "2026-12-08T20:04:18+00:00"}
 {"char": "圛", "edition_tag": "988g3f0wsu", "ids": null, "n_confirmed": 3, "semantic": "圛", "status": "stable", "unicode_cp": 22299, "updated_at": "2026-11-18T08:57:25+00:00"}
 {"char": "圜", "edition_tag": "988g3f0wsu", "ids": null, "n_confirmed": 20, "semantic": "圜", "status": "stable", "unicode_cp": 22300, "updated_at": "2026-11-19T21:39:40+00:00"}
-{"char": "土", "edition_tag": "988g3f0wsu", "ids": null, "n_confirmed": 24, "semantic": "土", "status": "stable", "unicode_cp": 22303, "updated_at": "2026-12-08T20:00:48+00:00"}
+{"char": "土", "edition_tag": "988g3f0wsu", "ids": null, "n_confirmed": 23, "semantic": "土", "status": "stable", "unicode_cp": 22303, "updated_at": "2026-12-08T20:00:48+00:00"}
 {"char": "在", "edition_tag": "988g3f0wsu", "ids": null, "n_confirmed": 27, "semantic": "在", "status": "stable", "unicode_cp": 22312, "updated_at": "2026-12-08T20:01:58+00:00"}
 {"char": "圩", "edition_tag": "988g3f0wsu", "ids": null, "n_confirmed": 3, "semantic": "圩", "status": "stable", "unicode_cp": 22313, "updated_at": "2026-11-18T09:07:59+00:00"}
 {"char": "圬", "edition_tag": "988g3f0wsu", "ids": null, "n_confirmed": 2, "semantic": "圬", "status": "sparse", "unicode_cp": 22316, "updated_at": "2026-11-18T09:14:45+00:00"}
@@ -1543,7 +1543,7 @@
 {"char": "帳", "edition_tag": "988g3f0wsu", "ids": null, "n_confirmed": 20, "semantic": "帳", "status": "stable", "unicode_cp": 24115, "updated_at": "2026-11-19T21:39:36+00:00"}
 {"char": "帶", "edition_tag": "988g3f0wsu", "ids": null, "n_confirmed": 21, "semantic": "帶", "status": "stable", "unicode_cp": 24118, "updated_at": "2026-11-26T20:12:31+00:00"}
 {"char": "帷", "edition_tag": "988g3f0wsu", "ids": null, "n_confirmed": 21, "semantic": "帷", "status": "stable", "unicode_cp": 24119, "updated_at": "2026-12-08T20:05:18+00:00"}
-{"char": "常", "edition_tag": "988g3f0wsu", "ids": null, "n_confirmed": 25, "semantic": "常", "status": "stable", "unicode_cp": 24120, "updated_at": "2026-11-27T04:11:40+00:00"}
+{"char": "常", "edition_tag": "988g3f0wsu", "ids": null, "n_confirmed": 23, "semantic": "常", "status": "stable", "unicode_cp": 24120, "updated_at": "2026-11-27T04:11:40+00:00"}
 {"char": "帽", "edition_tag": "988g3f0wsu", "ids": null, "n_confirmed": 1, "semantic": "帽", "status": "sparse", "unicode_cp": 24125, "updated_at": "2026-11-18T08:27:17+00:00"}
 {"char": "幃", "edition_tag": "988g3f0wsu", "ids": null, "n_confirmed": 1, "semantic": "幃", "status": "sparse", "unicode_cp": 24131, "updated_at": "2026-11-18T08:25:17+00:00"}
 {"char": "幄", "edition_tag": "988g3f0wsu", "ids": null, "n_confirmed": 5, "semantic": "幄", "status": "stable", "unicode_cp": 24132, "updated_at": "2026-11-19T21:39:53+00:00"}
@@ -1683,7 +1683,7 @@
 {"char": "徉", "edition_tag": "988g3f0wsu", "ids": null, "n_confirmed": 1, "semantic": "徉", "status": "sparse", "unicode_cp": 24457, "updated_at": "2026-11-18T09:30:57+00:00"}
 {"char": "徊", "edition_tag": "988g3f0wsu", "ids": null, "n_confirmed": 2, "semantic": "徊", "status": "sparse", "unicode_cp": 24458, "updated_at": "2026-11-19T21:34:46+00:00"}
 {"char": "律", "edition_tag": "988g3f0wsu", "ids": null, "n_confirmed": 23, "semantic": "律", "status": "stable", "unicode_cp": 24459, "updated_at": "2026-11-26T20:09:45+00:00"}
-{"char": "後", "edition_tag": "988g3f0wsu", "ids": null, "n_confirmed": 27, "semantic": "後", "status": "stable", "unicode_cp": 24460, "updated_at": "2026-11-28T19:58:06+00:00"}
+{"char": "後", "edition_tag": "988g3f0wsu", "ids": null, "n_confirmed": 26, "semantic": "後", "status": "stable", "unicode_cp": 24460, "updated_at": "2026-11-28T19:58:06+00:00"}
 {"char": "徐", "edition_tag": "988g3f0wsu", "ids": null, "n_confirmed": 26, "semantic": "徐", "status": "stable", "unicode_cp": 24464, "updated_at": "2026-12-08T20:00:36+00:00"}
 {"char": "徑", "edition_tag": "988g3f0wsu", "ids": null, "n_confirmed": 20, "semantic": "徑", "status": "stable", "unicode_cp": 24465, "updated_at": "2026-11-26T20:09:52+00:00"}
 {"char": "徒", "edition_tag": "988g3f0wsu", "ids": null, "n_confirmed": 22, "semantic": "徒", "status": "stable", "unicode_cp": 24466, "updated_at": "2026-11-27T04:11:39+00:00"}
@@ -2343,7 +2343,7 @@
 {"char": "曵", "edition_tag": "988g3f0wsu", "ids": null, "n_confirmed": 11, "semantic": "曵", "status": "stable", "unicode_cp": 26357, "updated_at": "2026-11-19T21:39:48+00:00"}
 {"char": "曶", "edition_tag": "988g3f0wsu", "ids": null, "n_confirmed": 1, "semantic": "曶", "status": "sparse", "unicode_cp": 26358, "updated_at": "2026-11-18T09:39:05+00:00"}
 {"char": "曷", "edition_tag": "988g3f0wsu", "ids": null, "n_confirmed": 23, "semantic": "曷", "status": "stable", "unicode_cp": 26359, "updated_at": "2026-11-26T20:10:48+00:00"}
-{"char": "書", "edition_tag": "988g3f0wsu", "ids": null, "n_confirmed": 31, "semantic": "書", "status": "stable", "unicode_cp": 26360, "updated_at": "2026-12-08T20:02:00+00:00"}
+{"char": "書", "edition_tag": "988g3f0wsu", "ids": null, "n_confirmed": 30, "semantic": "書", "status": "stable", "unicode_cp": 26360, "updated_at": "2026-12-08T20:02:00+00:00"}
 {"char": "曹", "edition_tag": "988g3f0wsu", "ids": null, "n_confirmed": 23, "semantic": "曹", "status": "stable", "unicode_cp": 26361, "updated_at": "2026-11-27T03:45:46+00:00"}
 {"char": "曼", "edition_tag": "988g3f0wsu", "ids": null, "n_confirmed": 20, "semantic": "曼", "status": "stable", "unicode_cp": 26364, "updated_at": "2026-11-19T21:39:13+00:00"}
 {"char": "曽", "edition_tag": "988g3f0wsu", "ids": null, "n_confirmed": 20, "semantic": "曽", "status": "stable", "unicode_cp": 26365, "updated_at": "2026-11-19T21:38:08+00:00"}
@@ -2412,7 +2412,7 @@
 {"char": "析", "edition_tag": "988g3f0wsu", "ids": null, "n_confirmed": 23, "semantic": "析", "status": "stable", "unicode_cp": 26512, "updated_at": "2026-11-26T20:09:49+00:00"}
 {"char": "枓", "edition_tag": "988g3f0wsu", "ids": null, "n_confirmed": 6, "semantic": "枓", "status": "stable", "unicode_cp": 26515, "updated_at": "2026-11-26T20:12:09+00:00"}
 {"char": "枕", "edition_tag": "988g3f0wsu", "ids": null, "n_confirmed": 15, "semantic": "枕", "status": "stable", "unicode_cp": 26517, "updated_at": "2026-11-19T21:38:56+00:00"}
-{"char": "林", "edition_tag": "988g3f0wsu", "ids": null, "n_confirmed": 27, "semantic": "林", "status": "stable", "unicode_cp": 26519, "updated_at": "2026-12-08T19:55:22+00:00"}
+{"char": "林", "edition_tag": "988g3f0wsu", "ids": null, "n_confirmed": 26, "semantic": "林", "status": "stable", "unicode_cp": 26519, "updated_at": "2026-12-08T19:55:22+00:00"}
 {"char": "枘", "edition_tag": "988g3f0wsu", "ids": null, "n_confirmed": 4, "semantic": "枘", "status": "stable", "unicode_cp": 26520, "updated_at": "2026-11-19T21:38:20+00:00"}
 {"char": "枚", "edition_tag": "988g3f0wsu", "ids": null, "n_confirmed": 20, "semantic": "枚", "status": "stable", "unicode_cp": 26522, "updated_at": "2026-11-26T20:09:52+00:00"}
 {"char": "果", "edition_tag": "988g3f0wsu", "ids": null, "n_confirmed": 23, "semantic": "果", "status": "stable", "unicode_cp": 26524, "updated_at": "2026-11-26T20:09:33+00:00"}
@@ -2603,7 +2603,7 @@
 {"char": "橙", "edition_tag": "988g3f0wsu", "ids": null, "n_confirmed": 5, "semantic": "橙", "status": "stable", "unicode_cp": 27225, "updated_at": "2026-11-19T21:39:24+00:00"}
 {"char": "橛", "edition_tag": "988g3f0wsu", "ids": null, "n_confirmed": 5, "semantic": "橛", "status": "stable", "unicode_cp": 27227, "updated_at": "2026-11-19T21:39:24+00:00"}
 {"char": "橜", "edition_tag": "988g3f0wsu", "ids": null, "n_confirmed": 4, "semantic": "橜", "status": "stable", "unicode_cp": 27228, "updated_at": "2026-11-19T21:39:24+00:00"}
-{"char": "機", "edition_tag": "988g3f0wsu", "ids": null, "n_confirmed": 20, "semantic": "機", "status": "stable", "unicode_cp": 27231, "updated_at": "2026-11-26T20:08:58+00:00"}
+{"char": "機", "edition_tag": "988g3f0wsu", "ids": null, "n_confirmed": 19, "semantic": "機", "status": "stable", "unicode_cp": 27231, "updated_at": "2026-11-26T20:08:58+00:00"}
 {"char": "橡", "edition_tag": "988g3f0wsu", "ids": null, "n_confirmed": 1, "semantic": "橡", "status": "sparse", "unicode_cp": 27233, "updated_at": "2026-11-19T21:38:35+00:00"}
 {"char": "橢", "edition_tag": "988g3f0wsu", "ids": null, "n_confirmed": 2, "semantic": "橢", "status": "sparse", "unicode_cp": 27234, "updated_at": "2026-11-19T21:36:18+00:00"}
 {"char": "橦", "edition_tag": "988g3f0wsu", "ids": null, "n_confirmed": 1, "semantic": "橦", "status": "sparse", "unicode_cp": 27238, "updated_at": "2026-11-19T21:38:20+00:00"}
@@ -4062,7 +4062,7 @@
 {"char": "綬", "edition_tag": "988g3f0wsu", "ids": null, "n_confirmed": 15, "semantic": "綬", "status": "stable", "unicode_cp": 32172, "updated_at": "2026-11-19T21:39:44+00:00"}
 {"char": "維", "edition_tag": "988g3f0wsu", "ids": null, "n_confirmed": 23, "semantic": "維", "status": "stable", "unicode_cp": 32173, "updated_at": "2026-11-27T04:11:42+00:00"}
 {"char": "綰", "edition_tag": "988g3f0wsu", "ids": null, "n_confirmed": 22, "semantic": "綰", "status": "stable", "unicode_cp": 32176, "updated_at": "2026-12-02T16:47:06+00:00"}
-{"char": "綱", "edition_tag": "988g3f0wsu", "ids": null, "n_confirmed": 14, "semantic": "綱", "status": "stable", "unicode_cp": 32177, "updated_at": "2026-11-26T20:12:30+00:00"}
+{"char": "綱", "edition_tag": "988g3f0wsu", "ids": null, "n_confirmed": 13, "semantic": "綱", "status": "stable", "unicode_cp": 32177, "updated_at": "2026-11-26T20:12:30+00:00"}
 {"char": "網", "edition_tag": "988g3f0wsu", "ids": null, "n_confirmed": 14, "semantic": "網", "status": "stable", "unicode_cp": 32178, "updated_at": "2026-11-19T21:39:55+00:00"}
 {"char": "綴", "edition_tag": "988g3f0wsu", "ids": null, "n_confirmed": 8, "semantic": "綴", "status": "stable", "unicode_cp": 32180, "updated_at": "2026-11-19T21:39:55+00:00"}
 {"char": "綵", "edition_tag": "988g3f0wsu", "ids": null, "n_confirmed": 3, "semantic": "綵", "status": "stable", "unicode_cp": 32181, "updated_at": "2026-11-18T09:42:23+00:00"}
@@ -4113,7 +4113,7 @@
 {"char": "縣", "edition_tag": "988g3f0wsu", "ids": null, "n_confirmed": 25, "semantic": "縣", "status": "stable", "unicode_cp": 32291, "updated_at": "2026-12-08T20:02:52+00:00"}
 {"char": "縦", "edition_tag": "988g3f0wsu", "ids": null, "n_confirmed": 9, "semantic": "縦", "status": "stable", "unicode_cp": 32294, "updated_at": "2026-11-26T20:12:26+00:00"}
 {"char": "縫", "edition_tag": "988g3f0wsu", "ids": null, "n_confirmed": 16, "semantic": "縫", "status": "stable", "unicode_cp": 32299, "updated_at": "2026-11-19T21:39:55+00:00"}
-{"char": "縮", "edition_tag": "988g3f0wsu", "ids": null, "n_confirmed": 13, "semantic": "縮", "status": "stable", "unicode_cp": 32302, "updated_at": "2026-11-19T21:39:50+00:00"}
+{"char": "縮", "edition_tag": "988g3f0wsu", "ids": null, "n_confirmed": 12, "semantic": "縮", "status": "stable", "unicode_cp": 32302, "updated_at": "2026-11-19T21:39:50+00:00"}
 {"char": "縱", "edition_tag": "988g3f0wsu", "ids": null, "n_confirmed": 20, "semantic": "縱", "status": "stable", "unicode_cp": 32305, "updated_at": "2026-11-19T21:38:37+00:00"}
 {"char": "縲", "edition_tag": "988g3f0wsu", "ids": null, "n_confirmed": 7, "semantic": "縲", "status": "stable", "unicode_cp": 32306, "updated_at": "2026-11-19T21:39:55+00:00"}
 {"char": "縳", "edition_tag": "988g3f0wsu", "ids": null, "n_confirmed": 2, "semantic": "縳", "status": "sparse", "unicode_cp": 32307, "updated_at": "2026-11-18T09:08:01+00:00"}
@@ -6397,7 +6397,7 @@
 {"char": "麴", "edition_tag": "988g3f0wsu", "ids": null, "n_confirmed": 1, "semantic": "麴", "status": "sparse", "unicode_cp": 40628, "updated_at": "2026-11-18T09:24:17+00:00"}
 {"char": "麻", "edition_tag": "988g3f0wsu", "ids": null, "n_confirmed": 8, "semantic": "麻", "status": "stable", "unicode_cp": 40635, "updated_at": "2026-11-26T20:09:38+00:00"}
 {"char": "麾", "edition_tag": "988g3f0wsu", "ids": null, "n_confirmed": 20, "semantic": "麾", "status": "stable", "unicode_cp": 40638, "updated_at": "2026-11-19T21:39:10+00:00"}
-{"char": "黃", "edition_tag": "988g3f0wsu", "ids": null, "n_confirmed": 20, "semantic": "黃", "status": "stable", "unicode_cp": 40643, "updated_at": "2026-11-19T21:37:26+00:00"}
+{"char": "黃", "edition_tag": "988g3f0wsu", "ids": null, "n_confirmed": 17, "semantic": "黃", "status": "stable", "unicode_cp": 40643, "updated_at": "2026-11-19T21:37:26+00:00"}
 {"char": "黄", "edition_tag": "988g3f0wsu", "ids": null, "n_confirmed": 11, "semantic": "黄", "status": "stable", "unicode_cp": 40644, "updated_at": "2026-11-26T20:11:55+00:00"}
 {"char": "黍", "edition_tag": "988g3f0wsu", "ids": null, "n_confirmed": 23, "semantic": "黍", "status": "stable", "unicode_cp": 40653, "updated_at": "2026-12-08T19:58:28+00:00"}
 {"char": "黎", "edition_tag": "988g3f0wsu", "ids": null, "n_confirmed": 23, "semantic": "黎", "status": "stable", "unicode_cp": 40654, "updated_at": "2026-11-26T20:09:47+00:00"}
